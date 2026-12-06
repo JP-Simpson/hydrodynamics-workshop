@@ -1,0 +1,4 @@
+#!/bin/bash
+set -e
+mkdir -p ${CONDA_DIR}/share/jupyter/lab/settings
+cp binder/overrides.json ${CONDA_DIR}/share/jupyter/lab/settings/overrides.json
